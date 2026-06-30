@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    height: 1000px;
+}
+.container{
+    border: solid 1px rgb(0, 0, 0);
+    height: 400px;
+    /* display: flex;
+    align-items: center;
+    justify-content: space-around; */
+    background-image: linear-gradient(to bottom, rgb(232, 223, 223), yellow);
+    margin-top: 100px;
+    /* position: relative; */
+}
+.box{
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:aliceblue;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+.box1{
+    background-color: red;
+   
+    
+}
+.box2{
+    background-color: blue;
+     position:sticky;
+    right: 0;
+    top:0;
+}
+.box3{
+    background-color: green;
+}
